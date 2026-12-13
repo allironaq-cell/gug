@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "anchorcharge",
+  "version": "${version}",
+  "name": "AnchorCharge",
+  "description": "Key 3: anchor slot, place, glowstone slot, charge (or rail then cart). Key 1: totem / bare hand + right click, or bow hold after a cart run. Both rebindable.",
+  "authors": ["AR_LEGENDZ"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.arlegendz.anchorcharge.AnchorChargeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
